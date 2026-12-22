@@ -1,7 +1,7 @@
 {
   "name": "Curious the Hunted",
   "short_name": "CuriousHunted",
-  "start_url": "./index.html",
+  "start_url": "./Curious-The-Hunted-TV-Updated.html",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#000000",
@@ -14,4 +14,3 @@
     }
   ]
 }
-
